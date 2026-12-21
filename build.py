@@ -9,6 +9,11 @@ for line in read('bank.txt').splitlines():
  head,a,b,r=line.split('|');p,n=head.split(' ',1);i=len(L[l]['c']);c=l+'-'+str(i)
  L[l]['c'].append(c)
  C[c]=dict(l=l,k=k,p=int(p),n=n,a=a,b=b,r=r)
+hints = Path("hints.txt").read_text(encoding="utf-8-sig").splitlines()
+assert len(hints)==len(C)
+for m,line in zip(C.values(), hints):
+ name,m["simple"],m["memory"]=line.split("|")
+ assert name==m["n"] and m["simple"] and m["memory"]
 random.seed(25)
 def add(q,c,s,opts,ans,d,k,p,**kw):
  assert q not in Q and 0<=ans<len(opts) and len({x[0].lower() for x in opts})==len(opts) and all(x[1] for x in opts)
@@ -114,6 +119,8 @@ for l,v in L.items():
  a=' '.join(S[l][1]);b=' '.join(S[v['k']][1]);g=grams(a);t=set(grams(b))
  report.append(f"{l} | "+(str(round(100*sum(x in t for x in g)/max(1,len(g))))+'%' if l!='5.1' else 'DOCX пуст')+f' | {len(a.split())}')
 Path('AUDIO.md').write_text('\n'.join(report),encoding='utf8')
+from alternatives import refine
+refine(C,Q)
 from photo_bank import add_photos
 add_photos(Q,C)
 Path('public').mkdir(exist_ok=True)

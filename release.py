@@ -11,6 +11,8 @@ self.onactivate=e=>e.waitUntil(caches.keys().then(a=>Promise.all(a.filter(k=>k.s
 self.onfetch=e=>e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)))
 """)
 import portable
+Path("docs").mkdir(exist_ok=True)
+Path("docs/index.html").write_bytes(Path("SocioPrep.html").read_bytes())
 import pathlib, zipfile
 
 with zipfile.ZipFile('SocioPrep.zip','w',zipfile.ZIP_DEFLATED) as z:

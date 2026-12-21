@@ -819,10 +819,10 @@ function concept(c, deep = false) {
         "</p>" +
         join(
           [
-            ["Объясни проще", m.r.split(".")[0]],
+            ["Объясни проще", esc(m.simple)],
             ["Приведи пример", Q[c + "1"].ru + " → " + m.n],
             ["С чем можно перепутать?", compare(c)],
-            ["Как запомнить?", m.n + " ↔ " + m.r],
+            ["Как запомнить?", esc(m.memory)],
             [
               "Покажи теорию",
               esc(
@@ -2067,7 +2067,7 @@ function render(scroll = true) {
     esc(p.name.slice(0, 1).toUpperCase()) +
     "</span><div>" +
     esc(p.name) +
-    small("Локальный профиль") +
+    small("Гость · сохранено в браузере") +
     '</div></div></aside><div class="shade" data-do="menu"></div><main><header>' +
     B(I("menu"), "menu", "mobile") +
     "<b>" +
