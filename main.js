@@ -120,6 +120,14 @@ const wi = [
   "",
   "compass",
 ];
+const plum =
+  '<svg aria-hidden="true" viewBox="0 0 24 24" style="width:1.18em;height:1.18em;vertical-align:middle;display:inline-block;stroke:none"><path fill="#855434" d="M11 8Q10 4 14 1L15 2Q12 5 13 8Z"/><path fill="#86c957" d="M12 6Q12 1 21 2Q19 8 12 6"/><ellipse fill="#68349e" cx="12" cy="14" rx="9" ry="9.5"/><ellipse fill="#9852cc" cx="10" cy="13" rx="7.2" ry="8.4"/><path fill="#672e91" d="M12 5Q18 12 11 22Q20 13 12 5"/><ellipse fill="#dfaffb" cx="7.5" cy="10" rx="1.5" ry="2.7" transform="rotate(30 7.5 10)"/></svg>';
+const plumTitle =
+  'Сливы <span role="img" aria-label="три сливы" style="white-space:nowrap">' +
+  plum.repeat(3) +
+  "</span>";
+const modeTitle = (mode) =>
+  ["По фото", "Сливы"].includes(mode) ? plumTitle : esc(mode);
 const nav = [
   "Dashboard",
   "Study Plan",
@@ -132,7 +140,7 @@ const nav = [
   "Quick Review",
   "Statistics",
   "Settings",
-  "По фото",
+  plumTitle,
 ];
 const ni =
   "layout-dashboard calendar-days book-open layers pen-line clipboard-list file-text circle-x zap chart-no-axes-column settings file-text".split(
@@ -1090,7 +1098,7 @@ function adaptive(a, n) {
 function photoPage() {
   return (
     title(
-      "Вопросы с фото",
+      plumTitle,
       "Ключ неофициальный. Местами текст восстановлен по смыслу. Спорные ответы не влияют на балл.",
     ) +
     resumeBox() +
@@ -1129,7 +1137,11 @@ function resumeBox() {
   return p.run
     ? box(
         row(
-          p.run.mode + " · " + (p.run.i + 1) + " / " + p.run.ids.length,
+          modeTitle(p.run.mode) +
+            " · " +
+            (p.run.i + 1) +
+            " / " +
+            p.run.ids.length,
           action("Продолжить", "resume"),
         ),
       )
@@ -1456,7 +1468,13 @@ function run() {
   return (
     '<div class="narrow">' +
     row(
-      "<h3>" + r.mode + " · " + (r.i + 1) + " / " + r.ids.length + "</h3>",
+      "<h3>" +
+        modeTitle(r.mode) +
+        " · " +
+        (r.i + 1) +
+        " / " +
+        r.ids.length +
+        "</h3>",
       '<b id="timer"></b>',
     ) +
     bar((r.i + 1) / r.ids.length) +
@@ -1558,7 +1576,7 @@ function history(z) {
               ? B(
                   new Date(r.start).toLocaleString("ru") +
                     " · " +
-                    r.mode +
+                    modeTitle(r.mode) +
                     " · " +
                     r.score +
                     "/" +
@@ -1586,7 +1604,7 @@ function result() {
       )
       .at(-1);
   return (
-    title("Результат", r.mode) +
+    title("Результат", modeTitle(r.mode)) +
     (r.lesson
       ? box(
           row(
@@ -2128,7 +2146,7 @@ function act(str) {
   switch (a) {
     case "photos": {
       const ids = photoIds.filter((q) => b === "all" || Q[q].variant === +b);
-      return start("По фото", "", d === "mix" ? shuffle(ids) : ids);
+      return start("Сливы", "", d === "mix" ? shuffle(ids) : ids);
     }
     case "menu":
       document.body.classList.toggle("open");
