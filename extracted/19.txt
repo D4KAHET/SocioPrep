@@ -1,0 +1,42 @@
+[1] Week 3. Social stratification, poverty, inequality Socio-Political knowledge (2) https://www.visualcapitalist.com/charted-the-jobs-most-impacted-by-ai/ 12
+[2] While I am checking your lecture notes… Please find the following information:What is the difference between medium salary and median salary?What is the medium and median salaries in Kazakhstan?  What salary do you want to have after graduating the Uni? (1) https://www.eurobak.kz/uploads/attachments/post_attachments/2121/5c0df4906567bbd3c3110bfbe65e8d1d.pdf 21
+[3] 1. What is social stratification? Social stratification: a sociological concept used to described structured inequalities between social groups within societies. Strata (singular: stratum) = layers, groups
+[4] 2. How does belonging to a certain socio-economic class affect individuals within that class? It affects their lifestyles and life chances. Individuals in lower socio-economic classes have poorer lifestyles and worse life chances (e.g. career opportunities, health).
+[5] Social Stratification: Closed and Open systems examples?Main Characteristics?  Historical Explanation?  Shapes?
+[6] 3. What is social mobility? Social mobility = The ability of individuals to move up or down the social hierarchy.  Higher social mobility = people can move up the social hierarchy if they work hard. 
+[7] Salaries in Kazakhstan https://stat.gov.kz/en/industries/labor-and-income/stat-wags/publications/421032/
+[8] 6. What big change in the class structure of Western societies happened after 1945? Large growth of the middle class.  The middle class now accounts for the majority of the population in Britain and other industrialised countries. 
+[9] Why did the middle class grow in Western societies after 1945? creation of the welfare state (государство всеобщего благосостояния) and growth of bureaucracies more doctors, teachers, bureaucrats, social workers etc.  2.   modern post-industrial economic development need more experts in law, finance, accounting, IT etc.  As a result of these two factors, the proportion of white-collar jobs (non-manual) rose significantly relative to blue-collar (manual) jobs over the course of the 20th century. 
+[10]  
+[11] Primary sector = agriculture, mining  Secondary sector = manufacturing, construction  Tertiary sector = services
+[12] New Challenge(2): AI (artificial Intelligence)
+[13] Why are we divided in classes? TheoriesStructural Functionalism  Conflict Theory
+[14]  
+[15] 
+[16] Marxist Perspective 
+[17]  
+[18] 4. What does it mean to operationalise a concept? To define a way to measure it. Theoretical concept => measurable variable It can then be measured in empirical research.
+[19] 5. What is the Erikson-Goldthorpe-Portocarero (EGP) schema (also called the Goldthorpe schema)? A schema for operationalising socio-economic class. Allocates people to socio-economic classes according to their: Market situation: income, opportunities for advancement (e.g. promotion) Work situation: power, authority and status at work 
+[20] The Goldthorpe / British National Statistics scheme
+[21] Example: KazakhstanJob categories in EY + Eurobak report on corporate benefits (1) 
+[22] 1. What is absolute poverty? The inability to afford basic physical needs required for survival. Such as: Food and water Clothing Shelter (a home) Basic healthcare Often measured by a fixed poverty line. The same standard for all societies. 
+[23] 2. What is relative poverty? Defined relative to a given society at a given time. Includes not only basic physical needs, but social and cultural needs. Able to participate fully in society with self-respect.
+[24] Relative poverty: depends on time and place Example: running hot water (from a tap), an inside bathroom and toilet: Britain 100 years ago: these were luxuries. Many developing countries today: these are luxuries. Britain today: these are basic necessities – if you don’t have them you are living in poverty.
+[25] 3. Which sociologist first developed the concept of relative poverty in his book Poverty in the United Kingdom (1979)?  Peter Townsend
+[26] Townsend’s definition of relative poverty “Individuals … can be said to be in poverty when they lack the resources to obtain the types of diets, participate in the activities and have the living conditions and amenities which are customary, or at least widely encouraged or approved, in the societies to which they belong. Their resources are so seriously below those commanded by the average individual or family that they are, in effect, excluded from ordinary living patterns, customs or activities.” (P. Townsend, Poverty in the United Kingdom, Penguin, 1979) 
+[27] 4. What is social exclusion? What can cause it (two main reasons)? People are excluded from living the normal life enjoyed by most people in that society. Can relate to: education work community life access to services Can be due to: lack of money (poverty) lack of opportunities E.g. discrimination E.g. people in rural areas who can’t access reliable internet 
+[28] 5. The concept of social exclusion is closely related to which type of poverty, absolute or relative? Explain your answer. Relative poverty. Both relative poverty and social exclusion are concerned with what people need to live a normal life enjoyed by most people in that society. 
+[29] 6. What is the consensual idea of poverty? Asking the public what things they consider to be necessary for a minimum standard of living. Tries to achieve a consensus (widespread agreement) in a society as to what poverty is.
+[30] 7. Who were the authors of the book The Spirit Level (2009)? What were their main arguments? (Kate) Pickett and (Richard) Wilkinson That inequality should be considered a social problem. Inequality is harmful for societal trust. It also causes stress and anxiety for poorer people. This results in worse health outcomes and higher levels of crime, which affect rich people as well as poor people. 
+[31] 8. How does John Goldthorpe (2010) disagree with Pickett and Wilkinson about inequality? Inequality should not be considered a social problem in itself. Our main concern should be reducing poverty and increasing social mobility. Providing everyone with access to high-quality education and job opportunities should be governments’ priorities. 
+[32] Measures of income inequality Socio-political knowledge Week 3. Skills seminar
+[33] Measures of income inequality Not everyone in a country has the same level of income. Income inequality exists in every society.  But how can we measure the level of income inequality in a particular country? 
+[34] Measures of income inequality For this course, you need to know the following measures of income inequality: Lorenz curve (how to draw) Gini coefficient (how to interpret) Income quintile ratio (how to calculate, how to interpret) 
+[35] The Lorenz curve ? ? ? ?
+[36] The Lorenz curve
+[37] Gini coefficient Gini coefficient = a number between 0 – 1. 0 = perfect equality (everyone has the same income) 1 = perfect inequality (one person has all the income, everyone else receives nothing)  Therefore… a higher Gini coefficient means a higher level of income inequality. 
+[38] GINI MAP – Let us find Kazakhstan! https://ourworldindata.org/grapher/economic-inequality-gini-index  Could the GINI coefficient be misleading? Look on India.  Methodology Data gathered Underreporting: the richest people might not share the data
+[39] Quintiles A quintile contains what % of the total population?  20%
+[40]  Income quintile ratio   % of income received by top 20% of population % of income received by bottom 20% of population Higher number = greater inequality
+[41] Income quintile ratio: example % of income earned by bottom 20% 9.8% % of income earned by top 20% 39,3% 40/10 = 4  This means that the top 20% of the population earns 8 times more than the bottom 20%.
+[42] Make your predictions!! Argentina Brazil China Finland India Iran Kazakhstan Mexico Russian Federation Sweden Turkey United Kingdom United States of America Vietnam From this list of countries, write down what you think are the: a. Top 3 most equal 	countries (by income) b. Top 3 most unequal 	countries (by income) 

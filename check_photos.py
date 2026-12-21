@@ -1,0 +1,32 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import json
+D=json.loads(Path("dist/course.json").read_text(encoding="utf8"))
+with sync_playwright() as api:
+    browser=api.chromium.launch(channel="chrome",headless=True)
+    p=browser.new_page(viewport={"width":1366,"height":950})
+    p.set_default_timeout(3500)
+    errors=[]
+    p.on("pageerror",lambda e:errors.append(str(e)))
+    p.on("dialog",lambda d:d.accept())
+    p.goto(Path("SocioPrep.html").resolve().as_uri())
+    def click(cmd):p.locator('[data-do="'+cmd+'"]').first.evaluate("el=>el.click()")
+    def state():return p.evaluate("JSON.parse(localStorage[Object.keys(localStorage)[0]])")
+    for variant,first,count in [(1,1,40),(2,1,35),(4,11,28)]:
+        click("go 11")
+        click("photos "+str(variant))
+        r=state()["run"]
+        assert r["ids"]==[f"p{variant}-{i}" for i in range(first,first+count)]
+        q=r["ids"][0]
+        click("pick "+str(D["Q"][q]["x"]))
+        click("check")
+        assert p.locator(".explain").count()
+        p.reload()
+        click("go 11")
+        click("resume")
+        assert state()["run"]["checked"][q]
+    click("go 11")
+    click("photos all mix")
+    assert len(set(state()["run"]["ids"]))==103
+    assert not errors, errors
+    print("Photo practice OK")

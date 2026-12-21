@@ -1,0 +1,115 @@
+1 1 5
+3.4-1 C|‘X’ is a social problem. Which of the following research questions is written from a social constructionist perspective?|What harm do people suffer as a result of X?|Who or what causes X?|When did policymakers begin to pay increased attention to X?|What policy responses could be introduced to reduce X?|Конструкционизм изучает, как проблема привлекает внимание общества и власти.
+z30
+2.1-5 C|What was the main reason for the growth of the middle class in Western societies after 1945?|Rebuilding Europe after World War II|The Industrial Revolution|The growth of the welfare state|The rapid expansion of the automobile industry|Расширение государственных услуг увеличило число специалистов и служащих.
+2.4-3 B|Peter Townsend pioneered the research of:|Absolute poverty|Relative poverty|Income inequality|Social class|Таунсенд изучал лишения относительно норм конкретного общества.
+z5
+z6|Which of the following statements is FALSE:
+4.2-0 C|Which type of regime seeks to control all aspects of public and private life?|Liberal democracy|Authoritarian|Totalitarian|Electoral autocracy|Тоталитарная власть претендует на контроль всех сфер жизни.
+4.1-0 D|Which of the following would be considered part of the informal organization of a political regime?|The constitution|Electoral law|Political institutions|Political behaviour|Реальное поведение может следовать неписаным нормам. Остальные ответы относятся к формальной структуре.
+z26
+1 10 6
+12.3-0 C|Primordialism is the belief that:|Nations are imagined communities|Nations have a right to self-determination|Nations have an objective, real, natural existence|Nations are a modern phenomenon that only emerged from the 18th century onwards|Примордиализм рассматривает нации как естественные общности.
+3.3-1 A|IPV is a type of abuse that takes place between:|Partners in a sexual relationship|Parents and children|Teachers and schoolchildren|Employers and employees|IPV относится к нынешним или бывшим интимным партнёрам.
+5.2-0 D|Which of the following is part of the horizontal dimension of power in a political regime?|Civil liberties|Freedom of the press|Freedom of assembly|Separation of powers|Горизонтальное измерение описывает отношения между ветвями власти.
+12.3-1 D?|Whose book was called The Revenge of the Past?|Alena Ledeneva|Benedict Anderson|Ernest Geller|Roland Grigor Suny|Предположительно Suny. Название книги в материалах курса не найдено.
+3.3-1 C|Which of the following NOT a form of coercive control?|Isolating the victim (e.g. stopping them seeing family/friends)|Belittling or humiliating the victim|Neglecting the victim|Telling the victim what clothes they can wear|В классификации курса neglect относится к отсутствию заботы. Другие действия ограничивают автономию или подчиняют человека.
+13.1-2 A?|A nation state’s external sovereignty depends on:|Recognition of it by other states in the international community|The size of its army|Acceptance of the regime’s legitimacy by its own citizens|The absence of systemic political corruption|Внешняя сторона связана с признанием другими государствами. Прямого ключа в курсе нет.
+10.3-0 D|Stanley Milgram’s psychological experiments, where participants believed they were giving electric shocks to learners, were designed to test:|Whether people would learn more quickly if they were punished for wrong answers|To what extent people would cause pain to others if they were paid for it|To what extent people enjoyed causing pain to others|To what extent people would obey authority figures|Милгрэм изучал подчинение авторитету. Наказание за ошибки было частью экспериментальной ситуации.
+3.2-5 A|Male authority and control over women being considered socially acceptable is known as:|Patriarchal norms|Matriarchal norms|Gender-based violence|Domestic violence|Вопрос о нормах, которые оправдывают мужское доминирование.
+4.1-0 A|How does Polity IV classify political regimes?|-10 (full autocracy) to +10 (full democracy)|0 (no democracy) to 100 (full democracy)|1 (authoritarian) to 5 (democratic)|A to F grades|Шкала Polity идёт от −10 до +10.
+1 19 3
+4.3-2 A|According to Levitsky and Way, what is one of the main challenges to Fukuyama’s ‘end of history’ thesis?|The persistence of stable authoritarian regimes challenges the idea of a universal trajectory|Democratic regimes are universally converging towards authoritarianism|All regimes are rapidly transitioning to liberal democracies|Political systems are increasingly becoming more similar across the globe|Устойчивые авторитарные режимы ставят под сомнение неизбежность единого пути к демократии.
+3.4-1 D|John Spector and Malcolm Kitsuse theorised the nature of:|Political regimes|Sovereignty|Corruption|Social problems|Вопрос на фото путает имена. В курсе Malcolm Spector и John Kitsuse изучают социальные проблемы.
+6.2-3 A|A civil society organisation that aims to influence government policy is known as:|A pressure group|An influence group|A power group|A control group|Pressure group добивается влияния на решения власти.
+9.5-0 B|What is a common criticism of corruption indices regarding their methodology?|They contain too much detail|There is a lack of transparency in how the scores are calculated|They do not allow comparisons between different countries|Many countries in the world are not included in the indices|Методологическая претензия касается непрозрачности вычисления итоговых баллов.
+z24
+z27
+11.3-4 C|In the context of gift-giving, ‘instrumentality’ means giving a gift because:|You want to show the other person respect|You want to make the other person happy|You want the other person to do something for you in return|It is a cultural norm in this situation|Инструментальный дар преследует конкретную цель, например ответную услугу.
+9.2-5 C|Which of the following is NOT a characteristic of Max Weber’s ideal-type bureaucracy?|Formal hierarchy|Clearly-defined rules and procedures|Promotion is on the basis of personal connections|Clear distinction between public and private spheres|Веберовская бюрократия основана на безличных правилах и квалификации. Личные связи противоречат этой модели.
+1 27 13
+5.2-2 B|The Watergate scandal in the USA brought about the resignation of which president?|John F. Kennedy|Richard Nixon|Bill Clinton|Donald Trump|В лекции об Уотергейте описана отставка Никсона.
+2.3-1 C|The Lorenz curve is a graphical representation of:|Inflation|Poverty|Income inequality|Social mobility|Кривая Лоренца показывает распределение дохода между долями населения.
+9.1-2 D|Abusing one’s power to obtain money from someone using threats or intimidation is known as:|Bribery|Embezzlement|Displacement of responsibility|Extortion|Угрозы и запугивание отличают вымогательство от добровольного предложения взятки.
+z28
+z31
+z32
+6.1-1 B?|What type of civil society does China have?|Only the legal conception|Only the sociological conception|Both the legal conception and the sociological conception|Neither the legal conception nor the sociological conception|Для этого разграничения по Китаю в материалах нет однозначного подтверждения.
+z34
+z35
+z36
+1 37 1
+z37
+9.3-3 D|Endemic corruption means:|Corruption involving powerful players and large sums of money|Corruption involving people in low-level of positions of power and small sums of money|Corruption that can be morally justified|Corruption that exists throughout the whole system|Endemic описывает распространение по всей системе. Первые два ответа описывают масштаб сделки.
+4.1-0 A|The V-Dem Institute publishes data on|Political regimes|Poverty|Domestic violence|Corruption|Данные V-Dem используются при сравнении политических режимов.
+z40
+2 1 36
+3.4-0 C|‘X’ is a social problem. Which of the following research questions is written from an objectivist perspective?|How did X come to be defined as a social problem by society?|Who were the main actors pushing for X to be defined as a social problem?|What policy responses could be introduced to reduce X?|When did policymakers begin to pay increased attention to X?|Объективист считает вред существующим и изучает способы его уменьшения. Другие вопросы касаются признания проблемы.
+z2
+2.3-2 C|A Gini coefficient of 0.8 indicates:|A high level of poverty|A low level of poverty|A high level of income inequality|A low level of income inequality|Значение 0,8 близко к единице и показывает высокое неравенство доходов.
+5.2-0 B|‘Separation of powers’ means that:|Nations possess self-determination|The executive’s powers are limited by the legislature and the judiciary|There is genuine electoral competition|There are rival factions within a political elite|Парламент и суды ограничивают полномочия исполнительной ветви.
+3.3-1 D|Which of the following is NOT a form of intimate partner violence:|Emotional|Sexual|Stalking|Eloping|Eloping обозначает добровольный побег пары. Остальные варианты описывают формы насилия или преследования.
+p1-6
+4.3-3 C|Which of the following scholars had a teleological view of history?|Karl Marx|Francis Fukuyama|Both A and B|Neither A nor B|У обоих история направлена к конечному состоянию. У Маркса это коммунизм, у Фукуямы либеральная демократия.
+3.3-1 A|Bride kidnapping can be considered a form of:|Gender-based violence|Corruption|Economy of favours|Social mobility|Принудительное похищение невесты нарушает свободу выбора и связано с гендерной ролью.
+12.3-1 A|Which scholar argued that nationalism became a social and political necessity in modern societies, due to work becoming more technical and impersonal?|Ernest Gellner|Ronald Grigor Suny|Bennedict Andersen|Albert Bandura|Геллнер связывал развитие индустриального общества с потребностью в общей стандартизированной культуре.
+2 10 33
+4.1-0 C|Which of the following would be considered part of the informal organization of a political regime?|Constitutional frameworks|Judicial bodies|Cronyism|Elected officials|Предпочтение друзьям опирается на неформальные связи.
+z37
+5.2-0 B|Which of the following is NOT part of the vertical dimension of power in a political regime?|Civil liberties|Separation of powers|Freedom of assembly|Freedom of association|Разделение властей относится к горизонтали. Вертикаль связывает государство и граждан.
+11.4-0 A|Which of the following sociologists wrote about blat in the USSR?|Alena Ledeneva|John Spector and Malcolm Kitsuse|Max Weber|John Goldthorpe|Леденёва исследовала советские сети обмена услугами.
+12.2-0 A|Which of the following is NOT important in the ethnic concept of the nation?|Citizenship|Ethnicity|Native language|Culture|Гражданство — критерий гражданской модели. Этническая модель выделяет происхождение и культуру.
+9.4-5 A|Government by those who seek to make personal gain at the expense of ordinary people is known as:|Kleptocracy|Cronyism|Nepotism|Embezzlement|Клептократия описывает систему правления ради личной выгоды верхушки.
+z16
+12.4-1 A|The concepts of ‘ingroups’ and ‘outgroups’ form part of which psychological theory?|Social identity theory|Social learning theory|Cognitive dissonance theory|Moral disengagement theory|Разделение на своих и чужих используется в теории социальной идентичности.
+z18
+2 19 34
+4.1-3 D|What classification does Regimes of the World use to categorise regimes in its annual report?|Full Democracy, Flawed Democracy, Hybrid Regime, Authoritarian Regime|-10 (full autocracy) to +10 (full democracy)|Democracy, Authoritarian, Totalitarian|Closed Autocracy, Electoral Autocracy, Electoral Democracy, Liberal Democracy|В RoW две категории автократий и две категории демократий.
+11.4-1 C|In China, an individual’s social network of mutually beneficial personal and business relationships is known as:|Sociolismo|Songli|Guanxi|Hongbao|Guanxi обозначает сеть связей и взаимных обязательств в Китае.
+4.3-2 A|What do Levitsky and Way argue about the concept of competitive authoritarian regimes?|They should be seen as distinct political entities rather than flawed democracies|They are declining in number|They will eventually evolve into liberal democracies|They are fundamentally unstable and short-lived|Конкурентный авторитаризм рассматривается как отдельный тип режима.
+9.5-0 B|The CPI is a corruption index published by Transparency International. ‘CPI’ stands for:|Corruption Prevalence Index|Corruption Perceptions Index|Corruption Persistence Index|Corruption Participation Index|CPI измеряет восприятие коррупции. Ключевое слово — Perceptions.
+p1-3
+5.2-2 C|In the Watergate scandal in the USA, President Nixon used criminal means to:|Make money through kickbacks and embezzlement|Censor journalists who criticised him|Learn about the plans of his electoral opponents|Falsify election results|В Уотергейте речь шла о получении информации из штаба политических соперников.
+z33|The Tangetopoli scandal was a political corruption scandal in:
+9.4-1 B|Giving jobs and other benefits to friends, political supporters etc. is known as:|Nepotism|Cronyism|Socialism|Nationalism|Cronyism означает предпочтение друзьям и союзникам. Nepotism касается родственников.
+z27
+2 28 35
+6.1-1 B|Freedom of association is most closely related to the concept of:|Free and fair elections|Civil society|Watchdog journalism|Lobbying|Свобода объединений позволяет создавать добровольные организации гражданского общества.
+4.2-1 C|According to Juan Jose Linz, which of the following is NOT usually true of authoritarian regimes?|Political power is concentrated in a small governing elite|There is a lack of political pluralism|They are based on a political ideology|There are restrictions on freedom of speech|Линц допускает ограниченный плюрализм. Развёрнутая обязательная идеология типична для тоталитаризма.
+z30
+p1-25
+p1-26
+3.3-3 A|Which psychological theory states that people repeat the behaviours they saw or experienced as a child?|Social learning theory|Cognitive dissonance theory|The agency theory of obedience|Moral disengagement theory|Бандура описывает усвоение поведения через наблюдение.
+6.2-3 C|Which of the following tactics is likely to be used by an insider pressure group?|Petitions and boycotts|Grassroots campaigns|Direct lobbying of policymakers|Street protests|Insider group имеет прямой доступ к принимающим решения.
+6.1-1 B|The Polish trade union Solidarity is a frequently-cited example of:|The role of ethnic nationalism in bringing an end to communist regimes|The role of oppositional civil society in bringing an end to communist regimes|The role of infighting within ruling elites in bringing an end to communist regimes|The role of shortages of consumer goods in bringing an end to communist regimes|Независимый профсоюз выступил организованной оппозицией в гражданском обществе.
+4 11 38
+10.4-4 D|A corrupt policeman takes a bribe. He tells himself, “All my colleagues in the police are taking bribes! It is absolutely normal!” According to Bandura’s theory, this is an example of:|Moral justification|Euphemistic labelling|Dehumanization|Diffusion of responsibility|Ссылка на всех коллег размывает личную ответственность.
+4.1-0 D|Which of the following is NOT an example of a political institution:|Parliament|Constitutional court|Ministry of Education|Private research institute|Частный исследовательский институт не относится к государственным органам.
+p2-13
+p2-14
+11.3-3 B|In the context of gift-giving, ‘sociability’ means giving a gift because:|Your mum told you that you should|You want to do something nice for the other person|You want the other person to do something for you in return|It is a cultural norm in this situation|Желание порадовать человека выражает отношение к нему. Ожидание услуги указывает на instrumentality.
+5.2-2 A|Watchdog journalism means that:|Journalists write about wrongdoing by people in power|Journalists experience threats and censorship|Journalists practice self-censorship|Journalists write about issues of national security|Пресса выполняет функцию общественного контроля, раскрывая злоупотребления власти.
+12.4-1 A|The concepts of ‘ingroups’ and ‘outgroups’ as part of social identity theory were developed by:|Henri Tajfel and John Turner|Julio Linz and Albert Bandura|Karl Marx and Friedrich Engels|None of the above|Тэджфел и Тёрнер исследовали идентичность через принадлежность к группам.
+12.1-5 D?|The “nation-state” status is given to the political body which has the following:|Defined territory|The community of people, identifying themselves as a nation|Legitimate government|All of the above|Предположительно требуется сочетание территории, нации и власти. Точный перечень критериев в лекции не подтверждён.
+4.1-0 B|What classification does Polity use to categorise regimes?|Full Democracy, Flawed Democracy, Hybrid Regime, Authoritarian Regime|-10 (full autocracy) to +10 (full democracy)|Democracy, Authoritarian, Totalitarian|Closed Autocracy, Electoral Autocracy, Electoral Democracy, Liberal Democracy|У Polity числовая шкала. Четыре типа от закрытой автократии до либеральной демократии относятся к RoW.
+4 20 39
+p2-20
+4.3-0 B?|According to Regimes of the World, over the past 15 years the number of democratic countries in the world has:|Significantly increased|Significantly decreased|Stayed the same|Increased, but only slightly|Направление общего спада в курсе обсуждается, но точный период и изменение числа стран отдельно не подтверждены.
+9.5-0 B|Which of the following is an accurate criticism of global corruption indices (for example CPI)?|They only measure petty corruption, not grand corruption|They impose Western definitions of corruption on all countries in the world|They use different definitions of corruption for different countries|Many countries in the world are not included in the indices|В семинаре отмечена возможная предвзятость из-за переноса западных критериев.
+z2
+12.3-4 A|According to Bennedict Anderson, print capitalism led to:|The formation of national identities|Exploitation of the working class|Censorship of books and newspapers|Financial crises|Общие печатные языки помогли незнакомым читателям осознать себя частью одной нации.
+9.2-3 A|An entrusted power is:|A power that a principal gives to an agent|A power that an agent gives to a principal|A power that a principal steals from an agent|A power that an agent steals from a principal|Доверитель передаёт полномочия исполнителю для выполнения задачи.
+9.1-1 A|Theft of money placed in one’s trust or belonging to one’s employer, e.g. stealing money from a government budget, is known as:|embezzlement|extortion|bribery|kleptocracy|Embezzlement — присвоение уже доверенных средств.
+3.3-1 B|In sociology, the abbreviation IPV stands for:|Inter personal violence|Intimate partner violence|Inner psychological violence|Intrinsic poverty violence|IPV означает насилие со стороны интимного партнёра.
+6.1-1 C|Freedom of association is most closely related to the concept of:|Separation of powers|Watchdog journalism|Civil society|Lobbying|Свобода объединения лежит в основе гражданского общества.
+9.2-3 D|The principal-agent problem can lead to:|Discrimination|Domestic violence|Censorship|Corruption|Различие интересов и недостаток контроля дают возможность злоупотребить полномочиями.
+4 30 37
+9.2-3 C|One of the causes of principal-agent problems is:|The principal and agent have the same interests|The principal and agent cannot agree on the correct business strategies|The principal cannot monitor all of the agent’s actions|Principals refuse to entrust power to agents|У доверителя меньше информации о действиях агента. Это затрудняет контроль.
+3.3-5 B|Psychological discomfort resulting from one’s behaviour conflicting with one’s values or ethical beliefs is known as:|Moral justification|Cognitive dissonance|Euphemistic labelling|Ethical trauma|Несогласованность поступков и ценностей вызывает когнитивный диссонанс.
+9.2-5 A|Which of the following is NOT a characteristic of Max Weber’s ideal-type bureaucracy?|Lack of a hierarchy|Clearly-defined rules and procedures|Merit-based promotion|Clear division between public and private spheres|Бюрократия у Вебера иерархична. Отсутствие иерархии противоречит модели.
+11.4-0 A|The use of personal connections in order to get access to goods and services in short supply is known as:|An economy of favours|An economy of bribes|An economy of friends|An economy of contacts|Обмен услугами через связи помогает получить доступ к дефицитным благам.
+p1-21
+6.3-4 D|Please give an example of a grassroot movement/campaign/organization:|The United Nations|Commonwealth of Independent States|World Trade Organization|Nevada-Semey campaign|Антиядерная кампания объединила граждан снизу. Другие три примера — межгосударственные организации.
+4.2-1 B|According to Juan Jose Linz, which of the following is NOT true of authoritarian regimes?|Political power is concentrated in a small governing elite|There is political pluralism|They do not have a political ideology|There are restrictions on freedom of speech|В семинарском противопоставлении имеется в виду полноценный плюрализм. Линц допускает ограниченный плюрализм, поэтому формулировка неточна.
+6.1-3 C|Which of the following arguments was made by sociologist Mark Howard:|The communist experience has led to high levels of domestic violence in post-communist societies|The communist experience has led to high levels of poverty in post-communist societies|The communist experience has led to low levels of civil society participation in post-communist societies|The communist experience has led to low levels of social mobility in post-communist societies|Марк Говард исследовал слабое участие в добровольных объединениях после коммунизма.
+15.1-1 C?|Which of the following countries was NOT a founder member of the European Economic Community (EEC)?|France|Germany|United Kingdom|Netherlands|В конспекте 15 список основателей оставлен для самостоятельного поиска. Ответ предварительный.

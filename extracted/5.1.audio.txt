@@ -1,0 +1,326 @@
+ Week 5 - Liberal Democracy and Its Crisis
+ Lecture 1 - Democracy, Meaning Models and Elections
+ Introduction
+ The interesting thing about the word "democracy" is that almost every country claims to be one.
+ The official name of North Korea is the Democratic People's Republic of Korea.
+ East Germany, a one-party communist state, called itself the German Democratic Republic.
+ Across the world, governments that hold no genuine elections still describe themselves as democratic,
+ and often insist that their version of democracy is the true-o-one.
+ This tells us something important.
+ Democracy is not only a description, it is also a claim to legitimacy.
+ It is a word that confers respectability, which is exactly why regimes want to use the word to describe themselves,
+ whether or not they are truly democratic.
+ And that is precisely why political scientists have had to work so hard to define the term
+ democracy carefully. If a word is valuable, people will fight over it.
+ So this week, we ask what democracy actually means and what makes some democracies liberal. We begin in this lecture with the first word,
+ what is democracy. We will find that this is much harder to answer than it first appears.
+ We will first ask where the word democracy came from before looking at what forms democracy
+ takes today. We will look at two great redefinations of the concept of democracy in Athens in ancient Greece in the fifth century before
+ the Common Era.
+ Athenian democracy was direct democracy, which means that citizens made political decisions
+ themselves rather than choosing other people to decide for them.
+ The central institution of ancient Athenian democracy was the assembly.
+ Any citizen could attend, speak, and vote on laws, taxes, and questions
+ of war and peace. Thousands of people attended the assembly in person.
+ Alongside it, sat a council, which prepared business for the assembly. Here the Athenians
+ used a device that still surprises people today. Many public positions were filled by
+ lot, meaning by random selection, like a lottery,
+ rather than by election. The reasoning was that election tends to favour the wealthy, the
+ well-connected, and the persuasive. Selection by lot gives every citizen an equal chance,
+ and it treats political judgement as something ordinary people possess, rather than a specialist's
+ skill. But we must be honest about who counted as a citizen, because the exclusions were enormous. only free adult men born of Athenian parents held political rights.
+ Estimates vary, but the citizen body was probably somewhere between 10 and 20% of all the
+ people living in Athens. So the first democracy in history was by modern standards
+ extremely narrow. The ancient model combined genuine popular power with the systematic
+ exclusion of most of the population. Part 2. Modern forms of democracy. part could physically gather in one place at the same time. They met on a hillside
+ terrace cut into the rock, a kind of giant open air amphitheater. There they argued voted
+ and decided together face to face, but modern states have millions of citizens. They
+ cannot all assemble together, and even if technology allowed them to vote on everything
+ from their phones, no citizen could possibly study all the complex decisions a modern government makes.
+ On taxation, health regulation, foreign policy and thousands of other matters, week after week.
+ So modern democracies are almost all representative democracies.
+ This means that citizens do not make decisions themselves.
+ They elect representatives who make decisions on their
+ behalf for a fixed period, typically four or five years. Those representatives must then
+ face the voters again at the next election. These representatives are often called members
+ of parliament, legislators or sometimes deputies. Representations solves the problem of size,
+ and it allows for specialization, since full-time legislators can study issues
+ in depth. But representative democracy also creates a new problem. Repressentatives can become
+ distant from the people they are supposed to represent. They may use their position of power to
+ serve their own interests, rather than the interest of those they are supposed to represent.
+ Even if they do not become selfish or corrupt, they can still become part of a powerful elite
+ that becomes detached from the lives and problems of ordinary citizens.
+ The gap between representatives and those they are supposed to represent
+ is the space in which much of the modern crisis of democracy takes place.
+ Elements of direct democracy do still exist today, notably the referendum.
+ A referendum is a vote in which citizens decide a specific question directly,
+ rather than leaving it to their representatives.
+ Switzerland uses referendums more than any other country,
+ holding several each year on matters ranging from taxation to immigration to transport policy.
+ Other countries use them rarely,
+ using them only for constitutional questions or matters of great national importance.
+ The United Kingdom's 2016 referendum on leaving the European Union is a well-known example. and they can settle questions that parliaments cannot resolve.
+ They can give legitimacy to a decision that people can sit a too important to be left to
+ representatives, but they have also attracted criticism. Critics argue that complex questions
+ get reduced to a simple yes or no, and that voters may be poorly informed about technical matters.
+ The question of how much direct democracy a modern state should use is therefore a controversial one.
+ Part 3, the Realist Turn, Schumpeter.
+ Joseph Schumpeter was an Austrian economist and political thinker who became one of the 20th century's most influential theorists of democracy, born challenged what he called the "classical doctrine of democracy."
+ By the classical doctrine, Schumpeter meant a particular understanding of democracy. He
+ presented it as the view that there is a common good that all reasonable people can
+ recognize that the people know what this common good is, and that they express their will
+ through elections. Government then carries out the will of the people. Schumpeter argued that the central assumptions of this doctrine were unrealistic.
+ He did not mean that citizens never share interests,
+ or that elections never communicate political preferences.
+ His argument was that democracy cannot safely be understood
+ at the discovery and implementation of a single pre-existing popular will.
+ First, Schumpeter argued that real politics is not usually like this.
+ Citizens disagree not only about means, or the methods for reaching a goal, but also
+ about ends, or the goals themselves. Their disagreements may arise from different material
+ interests. What benefits farmers may harm city dwellers, and what benefits one generation
+ may burden another. Disagreement about ends may also arise from different values. Some people place
+ greatest importance on individual freedom, while others prioritize equality, security,
+ or tradition. These disagreements cannot always be resolved through clear thinking or better
+ information, because they are not necessarily the result of confusion. People may understand
+ one another's positions perfectly, and still value
+ different things. Some policies may receive broad agreement, but Schumpeter's point is
+ that no determinate common good can simply be assumed in advance as the basis of democratic
+ decision-making. Second, Schumpeter argued that ordinary voters may be less informed and less rational about
+ politics than the classical doctrine assumes. This was one of his most provocative claims.
+ He observed that people who are careful and well-informed in their professional lives may
+ relax those standards when they turn to national politics. The reason he suggested is that the consequences of political
+ error are remote, diffuse and difficult to attribute. A business person who misjudges a market
+ may lose money immediately, and the loss is directly connected to that person's own decision.
+ But a voter who supports a bad policy usually pays little direct personal cost. The cost is spread across millions of people,
+ so any one voter's share of the damage may be very small.
+ Political consequences also tend to appear slowly.
+ A policy may take years to affect people's lives,
+ and by then it may be difficult to determine which decision caused which result.
+ This reduces the pressure on individual voters to investigate
+ political issues carefully before making a decision. Schumpeter's general point is that national
+ politics does not always create the same incentives for careful judgement as professional or
+ economic activity does. Third, Schumpeter argued that the will of the people is not necessarily
+ something that exists in advance and is then discovered through elections. Political leaders
+ and parties do not merely respond to fully formed public preferences. They also shape,
+ formulate, and sometimes create the preferences they claim to represent. Schumpeter therefore proposed a different and deliberately thin definition of modern democracy.
+ A thin definition is one that includes as little as possible.
+ It keeps only what is strictly necessary to call something a democracy and leaves everything
+ else out.
+ The opposite is a thick definition which builds many requirements into the concept. A thick
+ definition of democracy might demand participation between elections, social equality, and
+ wise policy. Schumpeter strips all of that away. This is why his approach is also called the
+ minimalist model. Democracy, he said, is an institutional arrangement in which individuals acquire the power to make decisions means the particular politicians
+ win the right to govern. Thirdly, a competitive struggle means that rival candidates compete
+ against one another for that right to govern. And finally, the people's vote is simply
+ the election where they compete for the right to govern. Both halves of the phrase a competitive
+ struggle for the people's vote, mattered to Schumpeter.
+ The competition must be real, so that genuine rivals are allowed to stand against the government of the day.
+ And the vote must be free, so that people can choose without fear of the consequences.
+ Without either one of those, the election is not a real competition, but only for show.
+ This definition does not require democracy to produce a single common
+ good or a wise policy outcome. It defines democracy primarily as a method for selecting
+ political leaders. Its central feature is competition. Rival leaders and organized groups
+ compete for the authority to govern, and voters decide between them. If the competition is genuine, those leaders can also
+ be removed through electoral defeat. Thus, democracy becomes a procedure for choosing and
+ crucially, for removing leaders. Its virtue is not that it produces wise policy, but that it allows
+ unpopular rulers to be removed peacefully. Notice what this definition leaves out.
+ It does not make popular participation between elections
+ a defining condition of democracy.
+ Nor does it require voters to understand every political issue,
+ or require governments to produce wise policies.
+ Schumpeter does, however, discuss the conditions
+ under which democratic competition can function. His model is therefore
+ not indifferent to every institutional or social condition. It simply does not place those
+ conditions at the centre of the definition itself. Schumpeter's view is often called the minimalist,
+ procedural, or competitive elitist model of little of a country before calling it a democracy.
+ On his definition, a country qualifies as a democracy, as long as rival parties compete in regular elections for control of the government.
+ It does not matter whether citizens have any influence between one election and the next. It does not matter
+ whether the parties on offer differ in any meaningful way. Critics argue that a system can
+ pass this test and still give its people very little real power. It has also been
+ criticised for treating citizens as passive consumers rather than participants. In
+ Schumpeter's account, the voters' job is to choose between
+ options that other people have already designed. Critics such as Carol Peetman and Benjamin
+ Barber argue that democracy should mean more than this. It should involve citizens
+ directly in making the decisions that affect them, and not only in choosing who makes them.
+ We return to their argument in part five.
+ Schumpeter's defenders would say that his definition is simply realism. It describes what
+ representative democracy actually is in the real world, rather than what we think it
+ ideally should be. In academic language, it is a descriptive account rather than a normative
+ one. Descriptive means concerned with how things actually are. Normative means concerned It can be operationalized and measured. Researchers can examine whether elections are competitive,
+ whether voters can choose freely,
+ whether the opposition can realistically win,
+ and whether governments can lose office through established electoral procedures.
+ Schumpeter's lasting contribution was not to prove that democracy is merely elite competition.
+ It was to offer a clear, restrained definition
+ that made it possible to study democracy as an observable political process.
+ The continuing debate is whether that clarity is worth the ideals and forms of participation that his definition leaves outside the centre of the concept.
+ Part 4.
+ "D'all and poliarchy"
+ The second great redefinition of democracy came from the American political scientist Robert
+ D'Or, and it began from an observation that is almost philosophical.
+ D'Or noticed that scholars used the word democracy in two completely different ways.
+ Sometimes they meant an ideal, a perfect system in which all citizens have fully equal influence
+ over collective decisions.
+ Sometimes they meant actual countries, such as the United States, Sweden, or Australia.
+ And these are not the same thing at all.
+ No real country has ever achieved the ideal.
+ Every real system falls short of the ideal to some extent or other.
+ Using one word in such completely different ways, D'all argued causes constant confusion.
+ It also lets defenders of any existing system claim the prestige of the ideal, and lets critics
+ dismiss any real system for failing to be perfect.
+ So in his 1971 book, Poliaki, participation and opposition, D'ul proposed an interesting solution. He said should reserve
+ the word democracy for the ideal, and use a new word, Poliaki, for the real world systems
+ that come closest to it. Poliaki comes from Greek roots meaning "rule by many". D'ul then asked
+ what distinguishes a Poliaki from all the other political systems in the real world, and he gave a two-part answer.
+ Real systems vary along two independent dimensions.
+ The first dimension is contestation, sometimes called public opposition or liberalization.
+ This asks how far people are permitted to oppose the government.
+ Can opposition parties organize?
+ Can critics speak? population can vote and stand for office. These two dimensions are genuinely independent
+ and that is Darl's key insight. A system can score high on one and low on the other.
+ Consider 19th century Britain, especially before the major reform acts. There was real political
+ contestation, with competing parties, a relatively independent press and governments that
+ could lose elections. But participation remained restricted. Many men could not vote,
+ and no women could vote in parliamentary elections.
+ Dial called such a system are competitive oligarchy. Be careful with the word oligarchy.
+ In everyday speech today, and especially in the post-Soviet world, an oligarch means a very rich
+ businessman with political influence.
+ Darl is using the older and broader meaning of oligarchy, which simply means rule by
+ a small group.
+ The word oligarchy comes from Greek roots meaning rule by the few, just as poliarchy means
+ rule by the many.
+ The competition for power in 19th century Britain was real,
+ but it took place only among the small minority of the population who had the right to vote.
+ That is the difference between poliarchy and oligarchy in dulls terms. A poliarchy has
+ the same competition, but the many take part in it rather than the few.
+ Now consider the opposite situation, a one-party state in which nearly all adults
+ formally have the right to vote, but no genuine opposition is permitted. Participation
+ is highly inclusive, but contestation is absent. Darl called this an inclusive hegemony.
+ It is inclusive because almost everybody can formally participate, but hegemonic because
+ one group or party dominates and cannot be meaningfully challenged.
+ A poliarchy is a system that scores high on both dimensions at once.
+ It has genuine political competition and broad inclusive participation.
+ And a system low on both permitting neither opposition nor participation is a closed hegemony. D'Or also specified what institutions
+ Apolliaki requires in practice.
+ In his later work, he listed six.
+ One, elected officials.
+ Control over government decisions is constitutionally vested
+ in officials chosen by citizens.
+ Two, free, fair, and these sources are protected by law.
+ 5. Association of Autonomy.
+ Citizens have the right to form independent associations and organizations, including political parties and interest groups.
+ 6. Inclusive citizenship. Practically, all adults have the right to participate politically, especially
+ by voting in elections and standing as a candidate in those elections. Look carefully at
+ that list, because it does something important. Only the first two features concern elections.
+ The other four are related to information, expression, association, and inclusive rights.
+ Doall is telling us that elections alone do not make a poliarchy. Elections are meaningless without the freedoms that make them real choices.
+ That insight leads directly to the final part of this lecture.
+ Part 5. Two Further Models of Democracy
+ Schumpeter and Doall are both realist thinkers
+ in the sense that they describe how democracies actually work.
+ Other theorists have argued that this is too accepting,
+ and that democracy should be understood as something richer.
+ Here are two models are worth knowing.
+ participatory democracy argues that shumpeter's model
+ mistakes are symptom for a permanent condition.
+ Yes, citizens are often poorly informed and disengaged, but this is because they are given so little people develop political skill and judgment by practicing them.
+ If citizens participate only by voting every four or five years, they never develop the
+ capacity that Schumpeter says they lack.
+ Participatory Democrats, therefore favour extending democratic practice into work places,
+ schools and local communities.
+ Democracy becomes not just a way of choosing governments, but a way of living.
+ Deliberative democracy starts from a different objection.
+ Ordinary democracy simply counts preferences.
+ It takes people's opinions as fixed and adds them up.
+ Deliberative Democrats argue that legitimacy comes not from counting preferences,
+ but from public reasoning.
+ A decision is democratic when those affected by it have genuinely discussed it, exchanged
+ reasons, and had the opportunity to change their minds.
+ It also has practical applications.
+ Several countries have used citizens' assemblies, in which a randomly selected group of ordinary
+ citizens chosen rather like an Athenian jury, spends weeks hearing evidence
+ and discussing a difficult question before making recommendations. Ireland used this method
+ on constitutional questions that its parliament had found impossible to resolve.
+ Notice that this is the Athenian principle of selection by lot,
+ returning in modern form. Part 6, free, fair and meaningful elections. We now turn from theory
+ to practice. If we want to judge whether a country's elections are genuinely democratic,
+ what exactly are we looking for? The standard international phrase is "free" and fair
+ elections. It is the formula used by election observers and by international
+ organizations, and you will hear it whenever an election anywhere is discussed.
+ But some political scientists argue that free and fair is not enough. An election
+ can be free and fair in every procedural respect and still be a pointless exercise. So a third condition is often added.
+ Democratic elections must be free, fair and meaningful.
+ The requirement that elections be free, fair and meaningful
+ is exactly what separates V-dems' middle two categories,
+ electoral autocracy and electoral democracy.
+ The great majority of countries in the world now hold elections,
+ including the autocke
+ so the existence of an election tells us very little on its own.
+ V-Dem classifies a country as an electoral democracy when its citizens can take part in
+ multi-party elections that are free, fair, and meaningful.
+ It classifies a country as an electoral autocracy when the multi-party elections do take place, but citizens lack
+ the freedoms, such as freedom of association and freedom of expression, that would make
+ those elections meaningful, free, and fair. The regime of all's elections as a ritual,
+ without accepting the risk of losing. Let's now break down what each word in the formulation
+ free, fair, and meaningful actually means in practice. Free elections concerns the act or family member can discover how a person voted. It requires universal suffrage, which means
+ that all adult citizens have the right to vote, and it requires that opposition candidates
+ can campaign without being harassed, arrested, or disqualified on invented grounds.
+ Fair concerns the conduct of the contest. Votes must be counted accurately and honestly, with no falsification of the result.
+ But fairness is not only about accurate counting of the votes, there must also be a level
+ playing field, meaning that competitors face broadly similar conditions.
+ This includes reasonable access to media coverage, so that opposition parties are not simply invisible,
+ and it includes a neutral election administration, rather than one staffed by the ruling party.
+ Meaningful is the condition that is sometimes missed, an election can be free and fair
+ in its procedures and still be meaningless. For an election to be meaningful, three things
+ are required.
+ First, there must be a real choice.
+ Voters must be able to choose among genuine alternatives
+ with significantly different policies, programs, or political directions.
+ Second, there must be a realistic possibility of incumbent turnover.
+ The opposition does not have to win every election,
+ but it must be possible for it to win and take office
+ through the electoral process. Third, elected officials must possess substantial political
+ power. If the most important decisions are made elsewhere, by an unelected leader, a party
+ committee or the military, then voting for a parliament may chain very little. Iran illustrates
+ this issue clearly. Iranians elect a parliament and a president, but an indirectly appointed, non-elected body
+ called the Guardian Council, decides which candidates are permitted to stand.
+ The Supreme Leader has supreme command of the armed forces, appoints the head of the judiciary
+ and determines the broad direction of security and foreign policy.
+ The Guardian Council also exercises important powers over legislation and elections.
+ Iranian citizens therefore do vote, and the elections have real political consequences
+ within the limits of the system.
+ However, the range of candidates is restricted, and the elected officers do not control
+ all the institutions where the most important decisions are made.
+ The elections therefore provide political participation without fully providing meaningful
+ democratic choice.
+ These three conditions of free, fair, and meaningful, together explain why so many autocracies
+ can hold elections without becoming democracies.
+ But that raises an obvious question. If the elections cannot remove the people who really hold power,
+ why do autocracies bother holding them at all?
+ Autocracies hold elections for several reasons.
+ Elections offer legitimacy, at home and abroad, because the ritual of voting looks like consent.
+ Elections also gather useful information, showing the regime where its support is thin
+ and which local officials can actually deliver votes. They distribute offices and rewards
+ among the elite, binding those people to the regime. And a crushing victory signals to
+ everyone that opposition is hopeless, which is often more useful to a ruler than a narrow win would be.
+ Conclusion
+ We set out to define a word that everybody claims, and we found that it has been defined and
+ redefined repeatedly. It began in Athens as direct democracy, genuine but extremely narrow.
+ Modern states use representative democracy because of scale, with the referendum surviving
+ as a direct element.
+ Schometer stripped the definition to a minimum, defining democracy as a competitive struggle
+ for the people's vote and valuing it chiefly because it lets citizens remove rulers
+ peacefully.
+ Doll went further and separated the ideal from the reality, inventing
+ poliarchy for real systems that combine high contestation with high inclusiveness and listing
+ the six institutions such systems require. Participatory and deliberative models argue that
+ democracy should be richer than either realist account allows. And in practice, democratic elections must be free, fair, and meaningful,
+ with the third of these the condition that autocracies most often fail. But notice something
+ about everything we have studied today. All of it concerns who decides and how they decide.
+ Democracy is about the power of the people to choose and remove their rulers. And yet this leaves a large and worrying
+ gap. What stops a government once elected from doing terrible things to the people who
+ did not vote for it? What protects the individual or a minority from the will of the
+ majority? Democracy alone does not answer this. For that we need a second idea, added
+ on top of democracy. That idea is liberalism, and it is the subject
+ of our next lecture, where we ask what it means for a democracy to be not just democratic,
+ but liberal.

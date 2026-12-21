@@ -1,0 +1,355 @@
+ Lecture series on social stratification, inequality and poverty.
+ Lecture 3. Measuring inequality and social mobility.
+ Introduction.
+ Earlier in this series, we said that the modern world is built on social class.
+ Class is an open system of stratification, where people can, in principle, move up or down the hierarchy.
+ Now we return to a difficult question. How open are class systems really? Can a child
+ born at the bottom of the pyramid actually reach the top? To answer questions like this,
+ we need to do something that sounds simple, but is surprisingly hard. We need to measure social class
+ and inequality. How much inequality is there in a society? Is it growing or shrinking?
+ How much do people really move between classes? Without numbers, any answers to these questions
+ will just be opinions and everyone has an opinion
+ about inequality.
+ With numbers, they become questions we can actually answer.
+ But measuring society is not like measuring the size of a room.
+ Here is the problem.
+ Sociologists want to study social class, but you cannot see social class. You cannot point to it, photograph it, or measure it with a ruler.
+ It is an abstract concept. It is an idea, not a physical thing. So how can we study it scientifically?
+ The answer is a key idea called operationalization. To operationalize a concept means to define it in a way that
+ can actually be measured. It means turning an abstract idea into something
+ concrete you can count or observe. Think about how a doctor handles health.
+ Health is abstract. You cannot measure health directly. So the doctor
+ operationalizes it by measuring things that can be measured.
+ The doctor measures blood pressure, heart rate, blood sugar and weight. Each one is a measurable
+ sign of the abstract idea health. Sociologists do exactly the same with class. The
+ big question is which measurable variables we should use? As we will see, different choices give
+ different answers, so the choice matters a great deal.
+ Part 1. How do we measure social class? Over the years, sociologists have found several ways
+ to operationalise class. Each one captures something real and each one misses something.
+ Let us look at the main ones. The simplest is income. This is how much
+ money a person earns in a year. It is easy to measure and easy to compare. In our everyday
+ conception of social class, we often think about it in terms of income. People in lower classes
+ earn less, people in higher classes earn more. But taking income alone as representative of social class can be misleading.
+ Imagine a very rich oligarch.
+ If he decided to take a break from earning money one year and spent the whole year sailing
+ around the world on his super yacht.
+ Would this mean he would fall into the lowest social class because he didn't earn any money?
+ Of course not, because he'd still be very rich.
+ So income alone cannot represent social class because it misses wealth.
+ Wealth is the total value of everything a person owns.
+ It is their property, their savings, their land and their shares.
+ Income is the money that flows in.
+ Wealth is the stock of money you have already built.
+ The two can be very different and wealth is often the more powerful.
+ The rich oligarch who earns no money one year still has enormous wealth,
+ and wealth brings great power and security with it. A worker who loses their job
+ has nothing to fall back on. The wealthy person can lose their income for years and barely notice.
+ This is why measuring only income hides much of the real inequality in a society.
+ The most widely used measure of class in sociology is occupation,
+ which simply means a person's job. This works
+ well because a job is closely tied to so much else. It is tied to your income, your education,
+ your working conditions, your security and your life chances. Tell a sociologist what someone
+ does for a living and they can predict a surprising amount about that person's life.
+ Researchers have built whole classification systems on this idea. In Britain, the NSSE system sorts jobs into eight classes.
+ At the top, in Class 1, are the higher managers and professionals.
+ At the bottom, in Class 8, are the long term unemployed.
+ The sociologist John Goldthorpe built another influential scheme.
+ He divided society into a service class of professionals and managers,
+ a set of intermediate classes and the working class.
+ These schemes let researchers compare people fairly
+ and consistently.
+ A third measure is education, which means a person's highest
+ qualification.
+ Education works as a clue to class because it is so
+ closely linked to the job and income a person will go on
+ to have.
+ Many surveys use it as a quick stand-in for class position.
+ Some researchers combine several of these
+ factors into a single composite measure. They mix income, education, and the prestige of a person's
+ job into one score. This gives a fuller picture than any single measure alone, because it captures more
+ than one side of a person's position. Finally, there is the most direct method of all. We can simply ask people.
+ This is called subjective class identification. You ask someone which social class do you
+ think you belong to. The results are revealing. In many surveys, large numbers of people call
+ themselves middle class even when their income and job would place them lower.
+ This tells us something important and a little surprising. How people feel about their
+ class position does not always match whether your objective numbers put them. Class
+ is partly a fact about money and it is partly a story people tell about themselves. So which measure is correct? There is no single
+ correct measure. Each of them shines a light on a different part of the truth, and good
+ researchers choose the measure that fits the question they are asking.
+ Part 2, a worked example, the middle class of Kazakhstan. We have just seen that class can be operationalised in several ways. Now let us
+ watch what happens when we try them on a real country.
+ Kazakhstan makes a perfect test case because it is a resource-rich, post-Soviet economy
+ that has experienced rapid growth and large-scale privatisation. It has modest income inequality
+ when measured by the genie coefficient, but very high concentration
+ of income and wealth at the very top.
+ All of these factors make the size and composition of the middle class highly sensitive
+ to how it is measured.
+ Ask one simple question.
+ How big is the middle class in Kazakhstan?
+ The answer changes completely depending on which operationalization you choose.
+ Start with income.
+ The most common method is called the absolute income approach.
+ You draw two income lines, a lower one and a number one, and count everyone in between as middle class.
+ But where should the lines go?
+ There is no single right answer, and this is the heart of the problem.
+ Different researchers put them in very different
+ places. One famous study in global research set the lower line at the average income of
+ Brazil and the upper line at the average income of Italy. Another set the lower line at
+ a poverty line and the upper line far above it. Each choice is reasonable. Each gives
+ a different answer. For Kazakhstan, one World Bank study published in 2018 set the lines at about $14.52 a day, adjusted for local prices.
+ Why did the authors of the study choose these numbers?
+ They used a statistical model based on which class Kazakh Stanley people said they felt they belonged to.
+ That is the method called subjective identification.
+ Then they analysed which income levels led people to call themselves middle class.
+ By this measure, the middle class grew very large between the early 2000s and the mid 2010s,
+ as oil wealth lifted average household incomes, expanded formal employment,
+ and supported higher consumption and asset ownership for millions of people.
+ Now switch to wealth and in particular to property. Here, a special feature
+ of Kazakhstan matters. When the Soviet Union collapsed, the state housing that families
+ lived in was transferred to them, often for almost nothing in the 1990s. In a single stroke,
+ millions of ordinary families became the legal owners of their homes. So if we operationalized
+ the middle class by property ownership, a very large share of the population qualifies, because most Kazakh Stanley families own the house or the apartment that they live in.
+ By this measure, the middle class looks larger still, now switch once more, to subjective identification.
+ When Kazakh Stanley citizens are simply asked which class they financial assets, business equity, and high value property.
+ When researchers correct for this, they find that the richest 1% of people in Kazakhstan
+ receive around 15% of all income in the country.
+ That is almost as much as the poorest half of the entire population combined.
+ From figures like these, some researchers argue that Kazakhstan's true middle class is actually quite small.
+ So which is it? Does Kazakhstan have a large middle class or a small one?
+ The honest answer is that it depends entirely on how you operationalise the term.
+ By income bands, by property, or by self-identification, the middle class looks fairly large.
+ By the concentration of income at the top, it looks then.
+ The same country measured in different
+ ways gives different answers. This is exactly why a careful sociologist never simply asks
+ how big the middle class is. They first ask how precisely it is being defined.
+ There is one last thing worth knowing, because it ties back to our earlier lectures.
+ Kazakhstan's middle class has two very different routes. Part of today's more affluent
+ groups has routes in the late Soviet and early
+ post-Soviet elite, as some former officials and managers were able to convert their positions
+ and access to assets into private wealth during the transition. This group is often described
+ in the literature as part of the post-Soviet elite or upper middle strata rather than the core
+ of the mass middle class. The other part is a newer middle class, built on education, professional
+ skills and market position. This is the middle class seen through Weber's eyes, Part 3. You want to be able to compare inequality between different countries, or changes in inequality
+ in one country over time. For this, economists and sociologists use two famous tools.
+ They are the Lorenz curve and the Genie coefficient.
+ Start with a thought experiment. Imagine we line up everyone in a country from the person
+ with the least income to the person with the most income. Then we ask how the country's society, one person would earn everything, and everyone else would earn nothing.
+ Real countries lie somewhere between these two extremes, and the Lorenz curve is a way
+ of drawing exactly where. The Lorenz curve plots the share of the population from
+ poorest to richest against the share of income they receive. If income was shared perfectly
+ equally, the curve would be a straight diagonal line. This is called the line of equality. But in every real
+ society, the poorer part of the population receives less income than the richer part.
+ So the real curve sags below the diagonal, bending down and away from it, and here is
+ the key. The bigger the gap between the curve and the straight diagonal line, the more
+ unequal the society. A society with a curve close to the diagonal is fairly equal. A society
+ with a curve that sags far below it is highly unequal. You can literally see a country's
+ inequality as the size of that gap. The genie coefficient simply turns that gap into a single
+ number. It measures the area of the gap between the Lorenz curve and the line of perfect
+ equality. It produces a value between 0 and 1. A genie of 0 means perfect
+ equality, where everyone has the same income. A genie of 1 means perfect inequality,
+ where one person has everything. No real country is at either extreme. In practice, the most
+ equal countries such as those in Scandinavia have genie values around 0.25 to 0.30.
+ Highly unequal countries can reach 0.50, 0.60, or higher. The same measure is sometimes written
+ on a scale from 0 to 100 instead, called the genie index, simply by multiplying the genie coefficient
+ by 100. So on that scale, a genie coefficient of 0.30 becomes a genie of 30 on the genie index.
+ The two are exactly the same thing, just written differently. Why is this so useful?
+ Because it reduces something vast and complicated,
+ the entire income inequality of a nation
+ to one number that anyone can compare.
+ We can see this directly on the Lorenz curve.
+ If we draw two countries on the same graph,
+ the one whose curve sags further from the diagonal
+ is the more unequal of the two,
+ and it will have the higher
+ genie. That single number lets us line up the whole world. We can ask whether a country
+ is becoming more or less equal over time by watching its genie rise or fall. We
+ can rank countries against one another. We can measure whether a new government
+ policy made inequality better or worse. We can compare some countries today. At the
+ equal end, sit countries like Slovakia
+ and Norway, with genies of around 0.25. At the unequal end, sit South Africa, one of the
+ most unequal countries on earth, above 0.60. Most countries fall in between, and the world
+ average is around the high 0.30. Notice where Kazakhstan sits, with an official genie of around 0.29 or 29 on the
+ 0-100 scale, it is on paper one of the more equal countries in the world. It is more equal than
+ the United States, China or Brazil. But this is a good moment to remember a caution from earlier
+ in this lecture. The genie here measures only income and usually
+ misses wealth, and wealth is far more unequally shared. As we saw when we looked at
+ its middle class, Kazakhstan's income is far more concentrated at the very top
+ than its official genie suggests, once we correct for the households that
+ surveys miss. So a country's true inequality can be much greater than its
+ official genie implies.
+ The number is powerful, but like every measure,
+ you must know exactly what it does and does not capture.
+ Another commonly used measure of income inequality in a society is the income
+ quintile ratio.
+ To find the income quintile ratio, we line everyone up by income and split them
+ into five equal groups.
+ Each group is 20% of the population and each is called a
+ quintile. We then take the percentage of all the countries income earned by the
+ richest 20% and divide it by percentage of the countries income earned by the
+ poorest 20%. For example, imagine the top 20% earns 40% of all the country's
+ income and the bottom 20% earns 8% of all the country's income. 40% divided by
+ 8% gives an income quintile ratio of 5. This means
+ that the top 20% receive 5 times more income than the bottom 20%. The higher the ratio,
+ the greater the inequality. The genie coefficient and income quintile ratio are standard measures of
+ income inequality that are used by governments, researchers and international organisations all over
+ the world. Their greatest strength is that they turn something huge and complicated. has a star next to Norway or Brazil on the same scale. Second, we can track change over time
+ and see whether a country is becoming more equal
+ or less equal across the years.
+ Third, we can test whether a government's policies are working
+ by watching the number move after a reform.
+ A single standard measure also makes debate honest
+ because everyone is using the same measure
+ rather than trading vague impressions.
+ This is why governments, researchers and international organisations rely on the
+ genico-efficient and the quintile ratio so heavily.
+ They are not perfect as we are about to see, but they made the serious study of inequality
+ possible in the first place.
+ But it is also important that we understand the drawbacks of these measures, what they
+ do not show us. Both the genicoefficient
+ and the income quintile ratio measures share a deep weakness. They squeeze something vast
+ and complicated into one number. On the one hand, this simplicity makes comparison easy, but
+ the downside is that a single number cannot show the shape of inequality. This leads to
+ a surprising problem. Two countries
+ can have exactly the same genie coefficient and yet be unequal in completely different ways.
+ In one, the gap might lie between a rich elite and a comfortable majority. In the other,
+ the same genie might come from a comfortable majority and a small, desperately poor minority.
+ The number is identical. the human reality is not.
+ The measure tells us how much inequality there is, but not where it sits, or who suffers
+ from it. The genico-efficient has a further, more technical weakness. It is most sensitive
+ to what happens in the middle of the income range, and least sensitive to what happens at the
+ very top and the very bottom. This matters because the extremes
+ are often what we care about most. A country's richest 1% could pull dramatically further ahead,
+ while its genie barely moves. The measure can stay calm while the two ends of society are
+ stretching apart. The income quintile ratio has the opposite blind spot and blind spots of its own,
+ because it looks only at the top fifth and the bottom fifth,
+ it ignores everyone in between. The middle 60% of the population, which is most people in the country,
+ simply vanishes from the calculation. And because it treats the whole top fifth as one block,
+ it hides the concentration at the very peak. The ratio cannot tell the difference between two very
+ different types of top fifth. In one, the richest 20% might all be modestly
+ wealthy professionals who are all comfortably well off, with no one standing out. In the
+ other, that richest 20% might be dominated by a tiny handful of billionaires who hold most
+ of the group's income. The ratio treats these two very different situations as identical.
+ This is why researchers also look at other measures, such as the share of income going to the top 1%,
+ the very richest citizens in a country.
+ There are also problems that affect every measure we have met so far,
+ however they are built.
+ Recall our caution from earlier in this lecture.
+ Both the genie and the Quintile ratio
+ usually rest on survey data,
+ and surveys tend to miss the very richest households
+ whose income is the hardest to see.
+ So the true inequality is often greater than the official
+ figure suggests. There is a deeper issue too. Both measures usually track income, meaning
+ what people earn in a given year, but income is not the same as wealth, meaning everything
+ a person owns, their savings, property and investments, built up over a lifetime and often
+ passed down through a family.
+ Wealth is shared far more unequally than income almost everywhere in the world.
+ A retired couple and a young graduate might earn a similar modest income this year, yet
+ one owns a house worth a fortune and the other owns nothing at all.
+ To capture this, researchers use separate measures of wealth inequality, such as the
+ share of a country's total wealth
+ held by the richest 10%, or a wealth-based, genie coefficient, calculated the same way,
+ but applied to property and assets rather than pay packets. These wealth figures are almost
+ always more extreme than the income figures for the same country. This is why a careful
+ sociologist looks at income and wealth together, rather than choosing one. A country can look modestly unequal on income alone,
+ while hiding a much sharper divide in who actually owns things.
+ Income tells us who is earning well this year.
+ Wealth tells us who really holds the power and security in a society.
+ Neither figure alone gives the full picture.
+ Finally, both kinds of measure are silent on the question people often care about most.
+ They can tell us how unequal a society is, but nothing about whether that inequality
+ is fair.
+ A number cannot tell you whether a fortune was earned or inherited, or whether the
+ poorest can actually meet their basic needs.
+ So should we throw these measures away?
+ Not at all.
+ They allow the comparisons and the long-term tracking that this lecture depends on.
+ The lesson is not to abandon them, but
+ to read them wisely. Use more than one measure, because each one hides something different.
+ And always ask the same question a careful social scientist asks of any number. What
+ is it leaving out?
+ Part 5. Social mobility. Can people move? We now have the tools to return to the question
+ that open this lecture. Class is supposed to be open, so how much do people actually move between classes?
+ This is the question of social mobility, which means movement between positions in the social hierarchy.
+ Social mobility sits at the heart of politics as well as sociology.
+ Many governments promise to build a meritocracy. A meritocracy is a society where your position is decided by your own distinction is between vertical and horizontal mobility. Vertical mobility is movement up or
+ down the hierarchy. It is a real change in class. A child of factory workers who becomes
+ a doctor has moved up. This is upward mobility. A middle class person who loses everything
+ and falls into poverty has moved down. This is downward mobility. This is what people usually
+ mean by moving up in life. Horizontal mobility by contrast is movement
+ sideways. It is changing your job or your place without changing your class. A manager
+ who moves to a similar manager job at another company has changed employer, but not class.
+ Moving from a village to our marty, or abroad to work in Europe, is often horizontal too.
+ The place changes, but the class position may not. The second, deeper distinction concerns time.
+ Intergenerational mobility compares you with your parents. If your father was a factory
+ worker and you become an architect, that is upward intergenerational mobility. This is the
+ great test of how open a society is. It asks whether children can escape the class they were
+ born into. Intergenerational mobility, also called career mobility, looks within a single life.
+ It asks whether a person who starts in a low job works their way up or stays in the same
+ place their whole career.
+ How do sociologists actually measure this?
+ It is harder than measuring class at a single moment because you have to track positions
+ across time and even across generations.
+ The main method is the large survey.
+ Researchers ask thousands of people to questions. They asked, "What is your
+ job now?" And they asked, "What was your father's job when you were 14?" Then they
+ compare the answers. The results are often arranged in a mobility table. This is
+ a grid with the parents class along one side and the child's class along the other. If a society
+ were perfectly open, children would spread evenly across all classes, whatever their parents
+ did. If it were completely closed, every
+ child would end up in exactly their parents class. Every real society sits somewhere
+ between these two, and the mobility table shows exactly where.
+ Part 6 Absolute and Relative Mobility and Why the Difference Matters
+ We come now to the most important and sometimes misunderstood idea in the whole study of mobility. There are two very different things
+ we can mean by how much do people move. Confusing them leads people to badly wrong conclusions.
+ They are absolute mobility and relative mobility.
+ Absolute mobility is the total amount of upward movement in a society. It is simply how many people end up better off than their parents.
+ By this measure, the 20th century saw a huge amount of upward mobility in many countries.
+ Thus, numbers of people rose into higher-class jobs than their parents had held. But why?
+ Mostly not because society became fairer. It was because the economy itself changed.
+ Farming and heavy manual labour shrank. professional, office and service jobs multiplied.
+ There were simply more higher level jobs to go around, so more people rose into them.
+ It was like a lift carrying everyone up a floor.
+ Sociologists call this "structural mobility".
+ It is movement caused by a change in the shape of the job market, not by society becoming more open.
+ This is also where the great middle class of the modern world came from, the group we
+ followed across our first two lectures.
+ In the first lecture, we saw how the shift to white collar works swelled the middle
+ until the old class pyramid became a diamond.
+ Structural mobility is the very mechanism behind that reshaping.
+ And as we noted in the last lecture,
+ this is exactly the group that Marx's two-class model
+ could never predict.
+ Here is why that matters.
+ Lots of absolute mobility can make a society look open
+ and fair when really the lift just lifted everyone.
+ So sociologists use a sharper measure.
+ It is called relative mobility,
+ also known as social fluidity.
+ Relative mobility ignores the changing shape of the economy and asks a more honest question.
+ Compared with each other, do children from the bottom have the same chance of reaching
+ the top as children from the top have of staying there?
+ This is the true test of equality of opportunity.
+ It tests whether the competition is actually fair.
+ And here the findings are striking.
+ When researchers strip out the structural changes and measure relative mobility, they find
+ it is quite limited.
+ They also find it is remarkably similar across many different countries, including countries
+ with very different politics and policies.
+ The children of the advantage hold on to their advantages.
+ The children of the poor mostly stay near the bottom.
+ Your starting position still shapes your finishing position far more than the comfortable
+ idea of meritocracy admits.
+ The existence of some mobility does not mean a society is fair.
+ It is always possible to point to some individuals who rose from poverty to wealth, but
+ this does not prove that anyone can.
+ A few dramatic success stories tell us almost nothing about whether the system as a whole
+ is open.
+ When you measure it properly with relative mobility, the family you are born into remains
+ the single strongest predictor of where you will end up in life.
+ Stratification, as we saw in lecture one, is remarkably good at reproducing itself across the generations.
+ In the next lecture, we go to the bottom of the social hierarchy, and look closely at
+ the people who have least of all.
+ We turn to the study of poverty.
+ We ask what it really means, how we measure it, and why even rich societies have not
+ abolished it.

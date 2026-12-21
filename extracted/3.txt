@@ -1,0 +1,44 @@
+[1] *****
+[2] MIDTERM Knowledge students will be tested on
+[3] 2. Social stratification, poverty & inequality
+[4] Scholars: Peter Townsend, Wilkinson & Pickett, Karl Marx, Max Weber, Davis-Moore
+[5] Concepts: social stratification, socio-economic class, social mobility, operationalising a concept, absolute poverty, relative poverty, social exclusion, Davis-Moore  thesis, Functionalist and Conflict Social Exclusion theories, Means of production, Class, status, and party, Welfare state, Meritocracy
+[6] Empirical approaches:
+[7] Measuring inequality: Gini coefficient (able to interpret)
+[8] Measuring inequality: Lorenz curve (able to draw/interpret)
+[9] Measuring inequality: income quintile ratio (able to calculate/interpret)
+[10] International poverty line
+[11] Empirical knowledge:
+[12] Reasons for the growth of the middle class in Western societies post-1945
+[13] 3. Domestic violence & child abuse
+[14] Scholars: Leonore Walker, Albert Bandura, Malcolm Spector and John Kitsuse, George Herbert Mead
+[15] Concepts: domestic violence, intimate partner violence (IPV), child abuse, patriarchal norms, stalking, gaslighting, coercive control, bride kidnapping, neglect, Walker's cycle of abuse, Social problem, claims-makers, Social constructionism, Objectivist view, misogyny, Bobo doll experiment, Stages of Socialization (Primary, Secondary, Adult). Different types of family structures (nuclear, extended etc.)
+[16] Theoretical approaches: social learning theory (as an explanation for cycles of abuse, and approaches SLT suggests for breaking the cycle), Walker's cycle of abuse, learned helplessness, «I» and «Me» (Mead’s thesis), Social Identity
+[17] Empirical knowledge:
+[18] Different types of domestic violence
+[19] Different types of child abuse (including neglect)
+[20] Factors preventing abuse victims seeking help
+[21] 4. Political regimes
+[22] Scholars: Juan Jose Linz, Francis Fukuyama, Steven Levitsky & Lucan Way, Samuel Huntington (waves of democratization), Hannah Arendt
+[23] Concepts: regime, democracy, autocracy, authoritarian regime, totalitarian regime, post-totalitarian regimes, competitive authoritarianism, Competitive authoritarianism (Levitsky and Way), Autocratization State, government and regime, expert subjectivity, Western bias
+[24] Theoretical approaches: different systems for classifying regimes:
+[25] democracy – non-democracy (autocracy)
+[26] Linz: democracy – authoritarian – totalitarian (and post-totalitarian)
+[27] Regimes of the World: closed autocracy – electoral autocracy – electoral democracy, liberal democracy
+[28] Freedom House and Polity institutions and their measurements for regimes
+[29] 3 waves of democratization by Samuel Huntington
+[30] Arendt on ideology and terror in Totalitarian Regimes
+[31] Empirical approaches: two ways of measuring the level of democracy in the world: 1. counting the number of countries that are democracies; 2. by share of world population living in a democracy
+[32] Empirical knowledge: global and regional trends in regimes (is democracy increasing or decreasing?) according to V-Dem, Criticisms of regime indices (week 4, lecture 1: Part 6 Criticisms of regime indices)
+[33] 5. Liberal democracy and civil liberties
+[34] Scholars: Friedrich Hayek, Schumpeter, John Stuart Mill (Harm Principle and Majority oppression), John Locke (natural rights and liberalism)
+[35] Concepts: electoral democracy, liberal democracy, free, fair and meaningful elections, executive, legislature, judiciary, separation of powers, checks and balances, the rule of law, private property rights, freedom of the press, watchdog journalism, Direct Democracy and Representative Democracy, tyranny of the majority, The separation of Powers (Legislative, Executive and Judicial), system of check and balances, democratic backsliding, populism, hate speech.
+[36] Theoretical approaches:
+[37] Why private property rights are essential for individual liberty, according to Friedrich Hayek
+[38] Competitive struggle for the people's vote and institutional arrangements of a democracy according to Schumpeter
+[39] Empirical knowledge:
+[40] What happened in the News of the World phone hacking scandal in the UK, and what the scandal tells us about freedom of the press (slides)
+[41] 6. Power relations between the state and its citizens
+[42] Scholars: Marc Howard, Neil Smelser (6 conditions for social movement)
+[43] Concepts: civil society, freedom of association, freedom of assembly, pressure groups (insider and outsider), grassroots movements, Smelter’s 6 conditions for social movement (Lecture week 6, lecture 3: Part 1. Where Movements Come From, Non-Government Organization (NGOs), State: monopoly on the legitimate use of force by Max Webber, Public sphere / private spheres, ideology, mono-party system(one party), multi-party system (political pluralism).
+[44] Empirical knowledge: reasons for low levels of civil society participation in post-communist societies, according to Marc Howard, Nevada-Semipalatinsk movement in 1989

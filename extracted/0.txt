@@ -1,0 +1,49 @@
+[1] ENDTERM Knowledge students will be tested on
+[2] 8. Health and well-being: body, mind and society
+[3] Scholars: Martin Seligman, Michael Marmot, George Engel, Hans Selye, Richard Lazarus, Suzanne Kobasa, Robert Sapolsky, Abraham Maslow, Richard Wilkinson and Kate Pickett, Peter Saunders,John Goldthorpe
+[4] Concepts: biopsychosocial model, learned optimism, social gradient in health, stress: symptoms and types, stages of stress (General Adaptation Syndrome),  social hierarchy and chronic stress, motivation, Maslow's hierarchy of needs, burnout, status anxiety
+[5] Theoretical approaches: biopsychosocial approach, physiological approach to stress, cognitive appraisal, psychological hardiness theory, social determinants of health
+[6] Empirical knowledge:
+[7] Managing stress and coping strategies
+[8] Self-motivation
+[9] Health inequalities and social gradient
+[10] Health consequences of chronic stress
+[11] Criticisms of The Spirit Level
+[12] 9.Corruption
+[13] Scholars: Alena Ledeneva, Robert Klitgaard, Max Weber, Garrett Hardin
+[14] Concepts: corruption (including Transparency International’s definition), entrusted power, bribery, kickback, embezzlement, extortion, fraud, nepotism, cronyism, grand corruption, petty corruption, top-down corruption, bottom-up corruption, systemic corruption, patronage,clientelism, influence-peddling, kleptocracy
+[15] Theoretical approaches: principal-agent problem, Max Weber’s ideal type bureaucracy, need-based corruption, greed-based corruption, Klitgaard's formula,collective-action problem, Tragedy of the Commons,
+[16] Empirical approaches: Corruption Perceptions Index (CPI), Global Corruption Barometer (GCB)
+[17] Empirical knowledge:
+[18] Why did corruption suddenly generate such global interest in the 1990s?
+[19] Socio-economic effects of corruption and the reasons why corruption causes these effects
+[20] Criticisms and limitations of corruption measurement indices
+[21] 10. Ethics and behaviour
+[22] Scholars: Charles Cooley, Erving Goffman, Jonathan Haidt, Richard LaPiere, Daniel Kahneman, Stanley Milgram, Solomon Asch, Diane Vaugh, Irving Janis, Albert Bandura
+[23] Concepts: the moral self: identity and morality, values, norms, radius of trust, individualism, collectivism, interests, attitudes, will and choice, reciprocity trap, obedience to authority, conformity, social contagion, deindividuation, normalisation of deviance, groupthink, cognitive dissonance, mechanisms of moral disengagement, whistleblowing
+[24] Theoretical approaches: moral foundations, attitude–behaviour gap,dual-process theory (system 1 and system 2), constructive dissent
+[25] Empirical knowledge:
+[26] Moral socialisation: Where moral codes come from
+[27] Socialisation: How people learn social norms and values
+[28] Who actually blows the whistle? What makes people speak up?
+[29] 11. Culture and informal practices
+[30] Scholars: Edward Tylor,Samuel Huntington,William Graham Sumner, Franz Boas, Ferdinand de Saussure,Edward Sapir, Benjamin Lee Whorf, Roland Barthes,Marcel Mauss,Marshall Sahlins,Alena Ledeneva,
+[31] Concepts: culture and civilisation, ethnocentrism, cultural relativism, eurocentrism, signs and cultural codes, gift and payment, formal and informal institutions, blat,economy of favours, guanxi,jeitinho, sociolismo, wasta, universalism and particularism
+[32] Theoretical approaches: material and non-material culture, subcultures, nomadic and settled ways of life, linguistic relativity:the strong and weak versions, semiotics:denotation and connotation, Mauss’s three obligations, Sahlin’s three types of reciprocity
+[33] Empirical knowledge:
+[34] Gifts in Kazakh Practice
+[35] Expressive vs. instrumental giving of gifts
+[36] Reasons for the existence and use of blat in the USSR, according to Alena Ledeneva.
+[37] 12.Nations, nationalism and nation states
+[38] Scholars: Steven Grosby,Hans Kohn, Johann Gottfried Herder,Ernest Gellner,Benedict Anderson,Henri Tajfel and John Turner
+[39] Concepts: race, ethnicity, and nationality, nationalism, national self-determination, nation-state, nation-building, national identity, kinship,homeland, multiculturalism, assimilation, ethnic conflict
+[40] Theoretical approaches: ethnic and civic nationalism, primordialism and constructivism, imagined community, social identity theory
+[41] Empirical knowledge:
+[42] Advantages and disadvantages of ethnic and civic nationalism
+[43] When ethnicity becomes conflict
+[44] Kazakhstan as a case study of multi-ethnic state-building and nation-building
+[45] 13.International Relations and Conflict
+[46] Scholars: Justin Rosenberg, John Hobson, Immanuel Kant, Hans Morgenthau, Alexander Wendt, Christian Reus-Smit
+[47] Concepts: anarchy, political multiplicity, international order, sovereignty, imperialism, industrialisation, intergovernmental organisations (IGOs), international non-governmental organisations (INGOs), balance of power, historical materialism, capitalism, globalization, international law
+[48] Theoretical approaches: liberal internationalism, realism, social constructivism,postcolonialism,  three levels of institutions,
+[49] Empirical knowledge:  Arguments in favour and against of globalization

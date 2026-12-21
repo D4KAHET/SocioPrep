@@ -1,0 +1,20 @@
+{
+  "name": "Socio-Political Knowledge",
+  "date": "2026-12-25",
+  "optional": ["15"],
+  "note": "Неделя 15 — дополнительный материал",
+  "weeks": {
+    "2": "Social Stratification & Poverty",
+    "3": "Family & Domestic Violence",
+    "4": "Political Regimes",
+    "5": "Liberal Democracy",
+    "6": "State & Civil Society",
+    "8": "Health & Wellbeing",
+    "9": "Corruption",
+    "10": "Ethics & Behaviour",
+    "11": "Culture & Informal Practices",
+    "12": "Nations & National Identity",
+    "13": "International Relations",
+    "15": "European & Eurasian Integration"
+  }
+}
