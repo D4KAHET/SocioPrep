@@ -14,6 +14,12 @@ with sync_playwright() as api:
     def state():return p.evaluate("JSON.parse(localStorage[Object.keys(localStorage)[0]])")
     for variant,first,count in [(1,1,40),(2,1,35),(4,11,30),(12,1,40),(11,10,2)]:
         click("go 11")
+        panel=p.locator(".answer-list").nth([1,2,4,12,11].index(variant))
+        panel.locator("summary").first.click()
+        assert panel.locator("article").count()==count
+        assert panel.locator("article").first.is_visible()
+        panel.locator("article summary").first.click()
+        assert panel.locator("article details p").first.is_visible()
         click("photos "+str(variant))
         r=state()["run"]
         assert r["ids"]==[f"p{variant}-{i}" for i in range(first,first+count)]

@@ -903,3 +903,8 @@ th {
 .planLesson .inline {
   gap: 5px;
 }
+
+.answer-list > summary {font-weight:650;padding:12px 0;cursor:pointer;color:var(--accent, #9970f8)}
+.answer-list article {padding:18px 0;border-top:1px solid #8884;line-height:1.55;overflow-wrap:anywhere}
+.answer-list article p {margin:8px 0;font-weight:550}
+.answer-list article details p {font-weight:400}

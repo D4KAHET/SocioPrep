@@ -1108,6 +1108,50 @@ function adaptive(a, n) {
   take(() => true, n - r.length);
   return shuffle(r.slice(0, n));
 }
+function evidence(m) {
+  return join(
+    m.refs,
+    ([k, i]) =>
+      "<details><summary>" +
+      esc(S[k][0].split(/[\\/]/).pop()) +
+      " · § " +
+      i +
+      "</summary><p>" +
+      esc(S[k][1][i - 1]) +
+      "</p></details>",
+  );
+}
+function answerText(m) {
+  return m.noKey
+    ? "Нет надёжного ответа"
+    : "ABCD"[m.x] + ". " + esc(m.o[m.x][0]);
+}
+function answerList(qs) {
+  return (
+    '<details class="answer-list"><summary>Учить чисто ответы</summary>' +
+    join(
+      qs,
+      (m) =>
+        "<article><b>" +
+        m.number +
+        ". " +
+        esc(m.s) +
+        '</b><p class="' +
+        (m.uncertain ? "" : "greenText") +
+        '">' +
+        (m.uncertain
+          ? tag(m.noKey ? "Искажённый текст" : "Вероятно · вне зачёта") + " "
+          : "") +
+        answerText(m) +
+        "</p><details><summary>Почему?</summary><p>" +
+        esc(m.reason) +
+        "</p>" +
+        evidence(m) +
+        "</details></article>",
+    ) +
+    "</details>"
+  );
+}
 function photoPage() {
   return (
     title(
@@ -1148,7 +1192,8 @@ function photoPage() {
           row(
             action("По порядку", "photos " + v),
             B("Вперемешку", "photos " + v + " mix"),
-          ),
+          ) +
+          answerList(qs),
       );
     })
   );
@@ -1434,16 +1479,21 @@ function explain(q, r) {
     return (
       '<div class="explain">' +
       tag(
-        m.uncertain ? "Гипотеза · вне зачёта" : x === m.x ? "Верно" : "Ошибка",
+        m.noKey
+          ? "Искажённый текст · вне зачёта"
+          : m.uncertain
+            ? "Гипотеза · вне зачёта"
+            : x === m.x
+              ? "Верно"
+              : "Ошибка",
       ) +
       "<h3>" +
-      "ABCD"[m.x] +
-      ". " +
-      esc(m.o[m.x][0]) +
+      answerText(m) +
       "</h3><p>" +
       esc(m.reason) +
       "</p>" +
       small(m.d) +
+      evidence(m) +
       B("Открыть теорию", "focus " + c) +
       "</div>"
     );

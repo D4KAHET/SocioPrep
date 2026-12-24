@@ -123,6 +123,8 @@ from alternatives import refine
 refine(C,Q)
 from photo_bank import add_photos
 add_photos(Q,C)
+from lecture_keys import review
+review(Q,S)
 Path('public').mkdir(exist_ok=True)
 Path('public/course.json').write_text(json.dumps(dict(L=L,C=C,Q=Q,Z=Z,S=S,meta=json.loads(read('subject.json')),subject=json.loads(read('subject.json'))['name'],date=json.loads(read('subject.json'))['date']),ensure_ascii=False),encoding='utf8')
 Path('CONTENT_PROGRESS.md').write_text('# SocioPrep\n\nЛекция | Вопросы | Карточки | Проверка\n---|---:|---:|---\n'+''.join(f"{l} {v['t']} | {sum(Q[q]['c'] in v['c'] for q in B)} | {len(v['c'])} | структура и ссылки"+(' · слайды + ASR' if l=='5.1' else ' · частично' if l=='15.1' else '')+'\n' for l,v in L.items())+f'\nВсего {len(L)} раздела, {len(B)} вопросов, {len(C)} карточек. Отдельно 40 из PDF. Ключ неофициальный. Без прямого подтверждения '+', '.join(q[1:] for q in Z if Q[q]['uncertain'])+'.\nАудио ASR: '+', '.join(k for k in S if '.' in k)+'.\n',encoding='utf8')
