@@ -99,6 +99,19 @@ const ls = Object.keys(L),
   cs = Object.keys(C),
   bank = Object.keys(Q).filter((q) => !Z.includes(q) && !Q[q].photo),
   photoIds = Object.keys(Q).filter((q) => Q[q].photo),
+  uniquePhotos = [
+    ...new Map(
+      [...photoIds].reverse().map((id) => {
+        const m = Q[id];
+        return [
+          [m.s, ...m.o.map((o) => o[0])]
+            .map((s) => s.toLowerCase().replace(/[^a-z0-9]/g, ""))
+            .join("|"),
+          id,
+        ];
+      }),
+    ).values(),
+  ].reverse(),
   wk = (l) => l.split(".")[0],
   weeks = [...new Set(ls.map(wk))];
 const names = meta.weeks;
@@ -1105,17 +1118,24 @@ function photoPage() {
     box(
       row(
         "<div><h2>Все варианты</h2>" +
-          small(photoIds.length + " вопросов · между вариантами есть повторы") +
+          small(uniquePhotos.length + " вопросов без точных повторов") +
           "</div>",
         action("Вперемешку", "photos all mix"),
       ),
     ) +
-    join([1, 2, 4], (v) => {
+    join([1, 2, 4, 12, 11], (v) => {
       const qs = photoIds.map((id) => Q[id]).filter((m) => m.variant === v);
       return box(
-        tag(v === 4 ? "Май 2026" : "Декабрь 2024") +
+        tag(
+          v >= 11
+            ? "PDF · " +
+                (v === 11 ? "отличия от фото, текст искажён" : "полный вариант")
+            : v === 4
+              ? "Май 2026"
+              : "Декабрь 2024",
+        ) +
           "<h2>Вариант " +
-          v +
+          (v % 10) +
           "</h2>" +
           small(
             "№ " +
@@ -2145,7 +2165,10 @@ function act(str) {
     q = r?.ids[r.i];
   switch (a) {
     case "photos": {
-      const ids = photoIds.filter((q) => b === "all" || Q[q].variant === +b);
+      const ids =
+        b === "all"
+          ? uniquePhotos
+          : photoIds.filter((q) => Q[q].variant === +b);
       return start("Сливы", "", d === "mix" ? shuffle(ids) : ids);
     }
     case "menu":

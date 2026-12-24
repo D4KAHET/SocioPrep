@@ -12,7 +12,7 @@ with sync_playwright() as api:
     p.goto(Path("SocioPrep.html").resolve().as_uri())
     def click(cmd):p.locator('[data-do="'+cmd+'"]').first.evaluate("el=>el.click()")
     def state():return p.evaluate("JSON.parse(localStorage[Object.keys(localStorage)[0]])")
-    for variant,first,count in [(1,1,40),(2,1,35),(4,11,28)]:
+    for variant,first,count in [(1,1,40),(2,1,35),(4,11,30),(12,1,40),(11,10,2)]:
         click("go 11")
         click("photos "+str(variant))
         r=state()["run"]
@@ -27,6 +27,7 @@ with sync_playwright() as api:
         assert state()["run"]["checked"][q]
     click("go 11")
     click("photos all mix")
-    assert len(set(state()["run"]["ids"]))==103
+    assert len(set(state()["run"]["ids"])) == 110
     assert not errors, errors
     print("Photo practice OK")
+

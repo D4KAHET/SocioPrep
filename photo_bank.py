@@ -30,6 +30,10 @@ def add_photos(Q, C):
                      k=C[c]["k"], p=C[c]["p"], labels=list("ABCD"),
                      uncertain="?" in ans or key == "p4-36", reason=reason)
         m.update(photo=photo, variant=v, number=n, d=f"Вариант {v} · №{n} · Фото {photo}")
+        if v>=11:
+            m["d"]=f"PDF · Вариант {v-10} · №{n}"
+        elif v==4 and n>=39:
+            m["d"]=f"Вариант 4 · №{n} · обрезанный снимок, текст восстановлен"
         Q[key] = m
         n += 1
-    assert sum(bool(m.get("photo")) for m in Q.values()) == 103
+    assert sum(bool(m.get("photo")) for m in Q.values()) == 147
